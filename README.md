@@ -99,7 +99,7 @@ Each package carries generated agent skills in `agent-meta/`: a `manifest.json` 
 `skills/<name>/SKILL.md`. After installing OwlMeans packages, run the agent-skills installer once:
 
 ```sh
-npx @owlmeans/agent-skills@^0.2.2
+npx @owlmeans/agent-skills@^0.2.8-rc.0
 ```
 
 It scans `node_modules/@owlmeans/*/agent-meta/`, shows what guidance is available and, with your
