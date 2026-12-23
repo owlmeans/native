@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@owlmeans/client-context": "^0.2.9-rc.1",
-    "@owlmeans/client-resource": "^0.2.9-rc.1",
+    "@owlmeans/client-resource": "^0.2.9-rc.2",
     "@owlmeans/context": "^0.2.8"
   },
   "peerDependencies": {
