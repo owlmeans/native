@@ -22,8 +22,8 @@
   },
   "dependencies": {
     "@owlmeans/api-config-client": "^0.2.9-rc.1",
-    "@owlmeans/client": "^0.2.9-rc.3",
-    "@owlmeans/client-auth": "^0.2.9-rc.3",
+    "@owlmeans/client": "^0.2.9-rc.4",
+    "@owlmeans/client-auth": "^0.2.9-rc.4",
     "@owlmeans/client-context": "^0.2.9-rc.1",
     "@owlmeans/client-resource": "^0.2.9-rc.2",
     "@owlmeans/native-db": "^0.2.0",
