@@ -238,7 +238,7 @@
     },
     "libraries/common/packages/client-auth": {
       "name": "@owlmeans/client-auth",
-      "version": "0.2.9-rc.5",
+      "version": "0.2.9-rc.6",
       "dependencies": {
         "@owlmeans/api": "^0.2.9-rc.2",
         "@owlmeans/auth": "^0.2.8",
@@ -388,7 +388,7 @@
     },
     "libraries/common/packages/client-panel": {
       "name": "@owlmeans/client-panel",
-      "version": "0.2.9-rc.5",
+      "version": "0.2.9-rc.6",
       "dependencies": {
         "@hookform/resolvers": "^6.0.2",
         "@owlmeans/client": "^0.2.9-rc.5",
@@ -400,7 +400,7 @@
       },
       "devDependencies": {
         "@owlmeans/auth": "^0.2.8",
-        "@owlmeans/client-auth": "^0.2.9-rc.5",
+        "@owlmeans/client-auth": "^0.2.9-rc.6",
         "@owlmeans/context": "^0.2.8",
         "@owlmeans/dep-config": "^0.2.8",
         "@owlmeans/route": "^0.2.8",
@@ -411,7 +411,7 @@
       },
       "peerDependencies": {
         "@owlmeans/auth": "^0.2.8",
-        "@owlmeans/client-auth": "^0.2.9-rc.5",
+        "@owlmeans/client-auth": "^0.2.9-rc.6",
         "@owlmeans/config": "^0.2.8",
         "@owlmeans/i18n": "^0.2.8",
         "@owlmeans/router": "^0.2.8",
@@ -892,7 +892,7 @@
     },
     "libraries/common/packages/viable-common": {
       "name": "@owlmeans/viable-common",
-      "version": "0.2.9-rc.21",
+      "version": "0.2.9-rc.26",
       "dependencies": {
         "@owlmeans/agent-common": "^0.2.9-rc.2",
         "@owlmeans/auth": "^0.2.8",
@@ -969,7 +969,7 @@
       "dependencies": {
         "@owlmeans/api-config-client": "^0.2.9-rc.2",
         "@owlmeans/client": "^0.2.9-rc.5",
-        "@owlmeans/client-auth": "^0.2.9-rc.5",
+        "@owlmeans/client-auth": "^0.2.9-rc.6",
         "@owlmeans/client-context": "^0.2.9-rc.2",
         "@owlmeans/client-resource": "^0.2.9-rc.3",
         "@owlmeans/native-db": "^0.2.0",
@@ -1016,12 +1016,12 @@
       "dependencies": {
         "@owlmeans/auth": "^0.2.8",
         "@owlmeans/client": "^0.2.9-rc.5",
-        "@owlmeans/client-auth": "^0.2.9-rc.5",
+        "@owlmeans/client-auth": "^0.2.9-rc.6",
         "@owlmeans/client-config": "^0.2.8",
         "@owlmeans/client-context": "^0.2.9-rc.2",
         "@owlmeans/client-i18n": "^0.2.9-rc.5",
         "@owlmeans/client-module": "^0.1.11",
-        "@owlmeans/client-panel": "^0.2.9-rc.5",
+        "@owlmeans/client-panel": "^0.2.9-rc.6",
         "@owlmeans/client-route": "^0.2.9-rc.2",
         "@owlmeans/config": "^0.2.8",
         "@owlmeans/context": "^0.2.8",
