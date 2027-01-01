@@ -892,7 +892,7 @@
     },
     "libraries/common/packages/viable-common": {
       "name": "@owlmeans/viable-common",
-      "version": "0.2.9-rc.26",
+      "version": "0.2.9-rc.27",
       "dependencies": {
         "@owlmeans/agent-common": "^0.2.9-rc.2",
         "@owlmeans/auth": "^0.2.8",
